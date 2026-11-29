@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.74](https://github.com/martadams89/facebook-video-downloader/compare/v0.2.73...v0.2.74) (2026-11-29)
+
+
+### 🧹 Maintenance
+
+* **deps:** update renovatebot/github-action action to v48 ([#142](https://github.com/martadams89/facebook-video-downloader/issues/142)) ([f30b1d4](https://github.com/martadams89/facebook-video-downloader/commit/f30b1d441890dbc79da85423ecec474c6fc817e3))
+
 ## [0.2.73](https://github.com/martadams89/facebook-video-downloader/compare/v0.2.72...v0.2.73) (2026-11-28)
 
 
