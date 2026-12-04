@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.79](https://github.com/martadams89/facebook-video-downloader/compare/v0.2.78...v0.2.79) (2026-12-04)
+
+
+### 🧹 Maintenance
+
+* **deps:** update dependency wrangler to ^4.171.0 ([#153](https://github.com/martadams89/facebook-video-downloader/issues/153)) ([998811c](https://github.com/martadams89/facebook-video-downloader/commit/998811c8cf3448bdfc59da7eb9464d13b1bd0482))
+
 ## [0.2.78](https://github.com/martadams89/facebook-video-downloader/compare/v0.2.77...v0.2.78) (2026-12-02)
 
 
